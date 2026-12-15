@@ -13,6 +13,8 @@ El contenido de la página (textos, fotos y enlaces de WhatsApp) vive en `conten
 ```
 ├── index.html              # Landing (conserva el contenido por defecto como respaldo)
 ├── content.json            # Fuente única de contenido: textos, piezas, WhatsApp y fotos
+├── favicon.ico             # Icono de la pestaña (marca de AR Creaciones)
+├── apple-touch-icon.png    # Icono para móviles y accesos directos
 ├── _headers                # Reglas de caché para Cloudflare Pages
 ├── css/
 │   └── styles.css          # Paleta, tipografía, responsive y accesibilidad
@@ -20,7 +22,7 @@ El contenido de la página (textos, fotos y enlaces de WhatsApp) vive en `conten
 │   ├── render.js           # Carga content.json y pinta la landing
 │   └── main.js             # Menú móvil, reveal al scroll, lightbox, año automático
 ├── assets/
-│   ├── favicon.svg
+│   ├── favicon.svg         # Versión vectorial del icono (marca de AR Creaciones)
 │   ├── logo-ar.webp        # Logo completo (corazón + trébol + "AR Creaciones"), fondo transparente
 │   ├── logo-ar-light.webp  # Versión clara del logo para el pie de página oscuro
 │   ├── logo-mark.webp      # Solo el trébol, para el badge del hero
