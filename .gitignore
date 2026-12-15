@@ -1,0 +1,29 @@
+# Dependencias y sistema
+.venv/
+*.log
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Respaldos y copias de trabajo
+backups/
+/content (1).json
+/content (2).json
+/optimizar-imagenes.ps1
+/frases_Arcreaciones.txt
+/Landingpage alexarivascreaciones.md
+
+# Panel local de edición (no se publica en el repositorio)
+/admin.html
+/js/admin.js
+/css/admin.css
+
+# Originales y duplicados (viven fuera del repositorio)
+/WhatsApp Image*
+/Foto_Stand.jpeg
+/hero.jpeg
+/stand-bazar.jpg
+/logo.jpeg
+/pieza-*.jpeg
+/pieza-*.jpg
+/Arcreaciones For Landing Page/
