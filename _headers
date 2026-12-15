@@ -25,3 +25,8 @@
 
 /assets/favicon.svg
   Cache-Control: public, max-age=0, must-revalidate
+
+# Endpoint simple para monitores locales; siempre responde "ok"
+/health
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: no-store
