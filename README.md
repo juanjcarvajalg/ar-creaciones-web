@@ -1,7 +1,10 @@
 # AR Creaciones — Landing page
 
 Sitio estático minimalista para @alexarivascreaciones (bisutería artesanal, Caracas).
-HTML + CSS + JavaScript sin dependencias, publicado con **Cloudflare Pages** a partir de este repositorio.
+HTML + CSS + JavaScript sin dependencias, publicado con **Cloudflare Workers** (assets estáticos) a partir de este repositorio.
+
+**URL de producción:** https://ar-creaciones-web.juanjcarvajalg.workers.dev
+**Repositorio:** https://github.com/juanjcarvajalg/ar-creaciones-web
 
 El contenido de la página (textos, fotos y enlaces de WhatsApp) vive en `content.json` y se edita en local con un panel auxiliar (no incluido en el repositorio público).
 
@@ -41,7 +44,7 @@ Estos archivos siguen en el equipo para editar, pero `.gitignore` impide que se 
 
 ## Versiones
 
-- **15/12/2026**: preparación para publicación. Imágenes optimizadas (assets de 2,6 MB a 1,28 MB), logos en WebP con transparencia, `_headers` para Cloudflare Pages, `.gitignore` y README actualizados.
+- **15/12/2026**: publicación en Cloudflare Workers (`ar-creaciones-web.juanjcarvajalg.workers.dev`). Imágenes optimizadas (assets de 2,6 MB a 1,28 MB), logos en WebP con transparencia, `_headers` verificados, `.gitignore` y README actualizados.
 - **14/12/2026**: logo del corazón en cabecera (82 px) y contacto (168 px), versión clara en el pie, piezas 02–08 renombradas según sus fotos, galería completa de 9 piezas.
 - Respaldo previo a la optimización: `backups/assets-antes-optimizar-2026-12-15/`.
 - Copia de seguridad de la versión anterior: `backups/ar-creaciones_2026-12-14.zip`.
@@ -89,7 +92,7 @@ Opción B: VS Code con la extensión **Live Server** sobre `index.html`.
 
 ## Publicar cambios
 
-El repositorio remoto es `ar-creaciones-web` (público) y Cloudflare Pages publica automáticamente cada push a `main`.
+El repositorio remoto es `ar-creaciones-web` (público) y Cloudflare Workers publica automáticamente cada push a `main`.
 
 ```bash
 git add -A
@@ -100,22 +103,25 @@ git push
 Pasos a tener en cuenta:
 
 - No uses `git add -f` con archivos del `.gitignore`: el repositorio es público y todo lo que entre en un commit queda en el historial.
-- Tras el push, espera a que Cloudflare termine el despliegue y recarga con **Ctrl + F5**.
+- Tras el push, espera a que Cloudflare termine el despliegue (~1 minuto) y recarga con **Ctrl + F5**.
 - El panel local no se publica; la edición en producción se hace desde GitHub o publicando cambios hechos en local.
 
-## Despliegue en Cloudflare Pages
+## Despliegue en Cloudflare
 
-1. En el dashboard de Cloudflare: **Workers & Pages → Create → Pages → Connect to Git** y autoriza el repositorio `ar-creaciones-web`.
-2. Configuración del proyecto:
-   - Framework preset: **None**.
-   - Build command: vacío.
-   - Build output directory: `/`.
-   - Production branch: `main`.
-3. Cada push a `main` publica en `https://ar-creaciones-web.pages.dev` (y cada rama genera una vista previa).
-4. El archivo `_headers` aplica las reglas de caché: `content.json` y las fotos se revalidan siempre; los logos versionados (`?v=N`) se cachean un año.
-5. Dominio propio (opcional): en **Custom domains** añade el dominio y sigue las instrucciones DNS; el certificado SSL es gratuito.
+El proyecto está conectado a **Cloudflare Workers Builds** (el flujo actual de Cloudflare para sitios estáticos; antes llamado Pages):
+
+- **Proyecto / Worker:** `ar-creaciones-web`.
+- **Repositorio:** `juanjcarvajalg/ar-creaciones-web`, rama de producción `main`.
+- **URL pública:** `https://ar-creaciones-web.juanjcarvajalg.workers.dev` (el subdominio `*.pages.dev` no aplica en este modo).
+- **Compilación:** sin build propio; Cloudflare sube los archivos estáticos del repositorio (24 archivos, ~1,3 MB) mediante Wrangler.
+- **Caché:** el archivo `_headers` se aplica correctamente: `content.json` y las fotos se revalidan siempre; los logos versionados (`?v=N`) se cachean un año.
+- **Rutas:** `/index.html` redirige (307) a `/`, comportamiento normal de assets estáticos.
+
+Para conectar otro proyecto desde cero: en Cloudflare → **Workers & Pages → Create → Connect to Git**, autoriza el repositorio, deja el proyecto como sitio estático (sin framework) y publica. Para dominio propio: en el Worker → **Settings → Domains & Routes → Add custom domain** y sigue las instrucciones DNS; el certificado SSL es gratuito.
 
 > Al reemplazar un logo, cambia su nombre o sube la versión `?v=` en `index.html` para evitar que el navegador use la copia cacheada.
+>
+> Solo se publica lo que está en GitHub: `admin.html`, `js/admin.js`, `css/admin.css`, `backups/` y `.venv/` no son accesibles en la URL pública (responden 404).
 
 ## Paleta de marca (en `css/styles.css`)
 
