@@ -141,13 +141,14 @@
   "catalogo": {
     "eyebrow": "Promoción · Stock · Cotiza",
     "titulo": "Arma tu pedido",
-    "parrafo": "Selecciona las piezas que quieres cotizar. Al enviar, se abrirá WhatsApp con tu selección y tu mensaje listos para enviar.",
-    "nota": "Los precios y la disponibilidad se confirman por WhatsApp. Si buscas otra pieza o un diseño a medida, escríbenos.",
+    "parrafo": "Clic en las piezas que quieres cotizar, Clic en Enviar por WhatsApp. Se abrirá tu WhatsApp listo para enviar.",
+    "nota": "Los precios y la disponibilidad se confirman de inmediato por WhatsApp",
     "botonEnviar": "Enviar por WhatsApp",
     "mensajeIntro": "Hola AR Creaciones, quiero cotizar estas piezas:",
     "mensajeCierre": "Gracias.",
     "tituloCheckout": "Enviar cotización",
-    "placeholderMensaje": "Cuéntame si buscas un color, un regalo o algún detalle en particular."
+    "placeholderMensaje": "Cuéntame si lo preparo para regalo, si quieres otras piezas vistas en Instagram o alguna otra información.",
+    "estadoCatalogo": "Promociones y Stock relevantes"
   },
   "marca": {
     "eyebrow": "La esencia",

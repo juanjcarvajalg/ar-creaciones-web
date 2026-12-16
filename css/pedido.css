@@ -12,19 +12,6 @@
   margin-bottom: clamp(2.2rem, 5vw, 3.6rem);
 }
 
-.order-back {
-  display: inline-flex;
-  align-items: center;
-  margin-bottom: 1.7rem;
-  font-size: 0.66rem;
-  font-weight: 500;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--muted);
-  transition: color 0.3s var(--ease), gap 0.3s var(--ease);
-}
-.order-back:hover { color: var(--green); }
-
 .order-intro h1 {
   margin: 0.9rem 0 1rem;
   font-size: clamp(2.5rem, 5.6vw, 4.2rem);

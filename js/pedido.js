@@ -133,7 +133,9 @@
     }
 
     if (statusEl) {
-      setStatus(total === 0 ? PIEZAS.length + " piezas disponibles" : total + " de " + PIEZAS.length + " piezas seleccionadas");
+      setStatus(total === 0
+        ? (CATALOGO.estadoCatalogo || "Promociones y Stock relevantes")
+        : total + " de " + PIEZAS.length + " piezas seleccionadas");
     }
   }
 
