@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Pedido · AR Creaciones</title>
+  <meta name="description" content="Selecciona tus piezas favoritas, consulta precios y envía tu cotización por WhatsApp a AR Creaciones." />
+  <meta name="theme-color" content="#FAF9F6" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pedido · AR Creaciones" />
+  <meta property="og:description" content="Elige tus piezas, revisa precios y disponibilidad, y envía tu cotización por WhatsApp." />
+  <link rel="canonical" href="https://ar-creaciones-web.juanjcarvajalg.workers.dev/pedido.html" />
+  <meta property="og:url" content="https://ar-creaciones-web.juanjcarvajalg.workers.dev/pedido.html" />
+  <meta property="og:image" content="https://ar-creaciones-web.juanjcarvajalg.workers.dev/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="AR Creaciones · Bisutería artesanal hecha a mano en Caracas" />
+  <meta property="og:locale" content="es_VE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://ar-creaciones-web.juanjcarvajalg.workers.dev/assets/og-image.jpg" />
+
+  <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml" />
+  <link rel="icon" href="favicon.ico?v=2" sizes="any" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=4" />
+  <link rel="stylesheet" href="css/pedido.css?v=1" />
+</head>
+<body>
+  <a class="skip-link" href="#pedido-contenido">Saltar al contenido</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="AR Creaciones, volver al inicio">
+        <img class="brand-mark" src="assets/logo-ar.webp?v=6" width="80" height="76" alt="" loading="eager" />
+        <span class="brand-text">
+          <span class="brand-name">AR <em>Creaciones</em></span>
+          <span class="brand-tagline" data-content="header.tagline">Mi misión, resaltar la belleza femenina con el accesorio ideal para cada ocasión</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <a href="index.html#coleccion">Colección</a>
+        <a href="index.html#marca">La marca</a>
+        <a href="index.html#contacto">Contacto</a>
+        <a class="btn btn-primary btn-sm nav-cta" data-wa-general href="https://wa.me/584142676856?text=Hola%20AR%20Creaciones%2C%20vi%20su%20p%C3%A1gina%20y%20me%20interesa%20una%20pieza." target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="pedido-contenido" class="order-main">
+    <section class="container order-intro">
+      <a class="order-back" href="index.html#coleccion">← Volver a la colección</a>
+      <p class="eyebrow" id="catalogEyebrow">Promoción · Stock · Cotiza</p>
+      <h1 id="catalogTitle">Arma tu pedido</h1>
+      <p class="order-lead" id="catalogLead">
+        Selecciona las piezas que quieres cotizar. Al enviar, se abrirá WhatsApp con tu selección y tu mensaje listos para enviar.
+      </p>
+    </section>
+
+    <section class="container order-catalog" aria-labelledby="catalogTitle">
+      <div class="order-toolbar">
+        <p class="order-status" id="catalogStatus" role="status" aria-live="polite">Cargando piezas…</p>
+        <p class="order-hint">Toca una pieza para seleccionarla</p>
+      </div>
+
+      <div class="order-grid" id="catalogGrid"></div>
+
+      <p class="order-note" id="catalogNote"></p>
+    </section>
+
+    <section class="container order-checkout" aria-labelledby="checkoutTitle">
+      <div class="order-checkout-head">
+        <div>
+          <p class="eyebrow">Tu selección</p>
+          <h2 id="checkoutTitle">Enviar cotización</h2>
+        </div>
+        <p class="order-count" aria-live="polite">
+          <strong id="selectedCount">0</strong>
+          <span id="selectedLabel">piezas seleccionadas</span>
+        </p>
+      </div>
+
+      <form id="orderForm" novalidate>
+        <div class="order-field">
+          <label for="orderMessage">Mensaje (opcional)</label>
+          <textarea id="orderMessage" name="mensaje" rows="4" placeholder="Cuéntame si buscas un color, un regalo o algún detalle en particular."></textarea>
+        </div>
+
+        <div class="order-actions">
+          <button type="submit" class="btn btn-primary" id="sendOrder" disabled>Enviar por WhatsApp</button>
+          <button type="button" class="order-clear" id="clearSelection" hidden>Limpiar selección</button>
+        </div>
+
+        <p class="order-help" id="orderHelp">Selecciona al menos una pieza para enviar tu cotización.</p>
+      </form>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-light footer-seal" href="index.html" aria-label="AR Creaciones, volver al inicio">
+          <img class="brand-mark" src="assets/logo-ar-light.webp?v=6" width="87" height="82" alt="" loading="eager" />
+        </a>
+        <p data-content="footer.descripcion">Bisutería artesanal y piezas únicas. Diseñado y armado a mano en Caracas, Venezuela.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Enlaces del sitio">
+        <h3>Explorar</h3>
+        <a href="index.html#coleccion">Colección</a>
+        <a href="index.html#marca">La marca</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+
+      <div class="footer-links">
+        <h3>Síguenos</h3>
+        <a href="https://instagram.com/alexarivascreaciones" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://facebook.com/alexarivascreaciones" target="_blank" rel="noopener">Facebook</a>
+        <a data-wa-footer href="https://wa.me/584142676856" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> AR Creaciones · @alexarivascreaciones</p>
+      <p class="footer-sign" data-content="footer.firma">Hecho con cuidado, pieza por pieza.</p>
+    </div>
+  </footer>
+
+  <script src="js/pedido.js?v=1"></script>
+</body>
+</html>

@@ -985,8 +985,12 @@ button {
   .hero-actions { gap: 0.7rem; }
   .hero-actions .btn { flex: 1 1 auto; }
 
-  .gallery { grid-template-columns: 1fr; gap: 2.2rem; }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.3rem 0.95rem; }
   .card-media { aspect-ratio: 4 / 4.6; }
+  .card-info { padding-top: 0.8rem; }
+  .card-info h3 { font-size: 1.05rem; }
+  .card-info p { font-size: 0.72rem; }
+  .card-link { font-size: 0.6rem; letter-spacing: 0.14em; }
 
   .values li { gap: 0.9rem; }
   .contact-actions { flex-direction: column; width: 100%; }

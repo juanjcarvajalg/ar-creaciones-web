@@ -12,15 +12,18 @@ El contenido de la página (textos, fotos y enlaces de WhatsApp) vive en `conten
 
 ```
 ├── index.html              # Landing (conserva el contenido por defecto como respaldo)
-├── content.json            # Fuente única de contenido: textos, piezas, WhatsApp y fotos
+├── pedido.html             # Catálogo Promoción · Stock · Cotiza con envío a WhatsApp
+├── content.json            # Fuente única de contenido: textos, piezas, precios/estados, WhatsApp y fotos
 ├── favicon.ico             # Icono de la pestaña (marca de AR Creaciones)
 ├── apple-touch-icon.png    # Icono para móviles y accesos directos
-├── _headers                # Reglas de caché para Cloudflare Pages
+├── _headers                # Reglas de caché para Cloudflare
 ├── css/
-│   └── styles.css          # Paleta, tipografía, responsive y accesibilidad
+│   ├── styles.css          # Paleta, tipografía, responsive y accesibilidad
+│   └── pedido.css          # Estilos de la página de pedido
 ├── js/
 │   ├── render.js           # Carga content.json y pinta la landing
-│   └── main.js             # Menú móvil, reveal al scroll, lightbox, año automático
+│   ├── main.js             # Menú móvil, reveal al scroll, lightbox, año automático
+│   └── pedido.js           # Selección de piezas y mensaje de WhatsApp de pedido.html
 ├── assets/
 │   ├── favicon.svg         # Versión vectorial del icono (marca de AR Creaciones)
 │   ├── logo-ar.webp        # Logo completo (corazón + trébol + "AR Creaciones"), fondo transparente
@@ -46,6 +49,7 @@ Estos archivos siguen en el equipo para editar, pero `.gitignore` impide que se 
 
 ## Versiones
 
+- **16/12/2026**: nueva página `pedido.html` (botón “Promoción · Stock · Cotiza” en Contacto). Catálogo en 4 columnas en escritorio y 2 en móvil, con selección múltiple, mensaje opcional y envío a WhatsApp con piezas, precios y estados. Cada pieza incorpora `precio` y `estado` en `content.json` (valores iniciales “Consultar” y “Stock”, editables desde el panel local). La galería principal pasa a 2 columnas en móvil.
 - **15/12/2026**: publicación en Cloudflare Workers (`ar-creaciones-web.juanjcarvajalg.workers.dev`). Imágenes optimizadas (assets de 2,6 MB a 1,28 MB), logos en WebP con transparencia, `_headers` verificados, `.gitignore` y README actualizados.
 - **14/12/2026**: logo del corazón en cabecera (82 px) y contacto (168 px), versión clara en el pie, piezas 02–08 renombradas según sus fotos, galería completa de 9 piezas.
 - Respaldo previo a la optimización: `backups/assets-antes-optimizar-2026-12-15/`.
@@ -89,8 +93,9 @@ Opción B: VS Code con la extensión **Live Server** sobre `index.html`.
 - `content.json` es la fuente única. Al cargar, `js/render.js` rellena los textos, la galería, la franja animada y los enlaces de WhatsApp.
 - `index.html` conserva el contenido por defecto como respaldo si el JSON no carga.
 - Las piezas de la galería se generan desde `galeria.piezas` (9 elementos: `pieza-01` … `pieza-09`). Para publicar una foto nueva, selecciónala en el panel: se guardará con el mismo nombre que espera el JSON.
-- En escritorio la galería se ve en 3×3; en tablet en 2 columnas; en móvil en 1 columna.
-- También puedes editar `content.json` directamente desde GitHub en el navegador; al guardar el commit, Cloudflare Pages redepliega solo (~1 minuto).
+- En escritorio la galería se ve en 3×3; en tablet en 2 columnas; en móvil en 2 columnas.
+- `pedido.html` lee `galeria.piezas` (nombre, precio, estado, foto) y los textos de `catalogo`. Los precios y estados se editan en cada pieza del panel local; el mensaje de WhatsApp se arma con la selección y el texto del cliente, y se abre en `wa.me/584142676856`.
+- También puedes editar `content.json` directamente desde GitHub en el navegador; al guardar el commit, Cloudflare redepliega solo (~1 minuto).
 
 ## Publicar cambios
 

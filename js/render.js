@@ -161,6 +161,7 @@
     setText('[data-content="contacto.parrafo"]', contacto.parrafo);
     setText('[data-content="contacto.botonPrincipal"]', contacto.botonPrincipal);
     setText('[data-content="contacto.botonSecundario"]', contacto.botonSecundario);
+    setText('[data-content="contacto.botonPromocion"]', contacto.botonPromocion);
     setText('[data-content="contacto.lineaFinal"]', contacto.lineaFinal);
 
     var h2 = qs('[data-content="contacto.titulo"]');

@@ -2,6 +2,9 @@
 /index.html
   Cache-Control: public, max-age=0, must-revalidate
 
+/pedido.html
+  Cache-Control: public, max-age=0, must-revalidate
+
 /content.json
   Cache-Control: no-cache, must-revalidate
 
