@@ -275,14 +275,22 @@
     bindEventos();
     actualizarEstado();
 
-    fetch("content.json", { cache: "no-cache" })
-      .then(function (res) {
+    Promise.all([
+      fetch("content.json", { cache: "no-cache" }).then(function (res) {
         if (!res.ok) throw new Error("No se pudo cargar content.json");
         return res.json();
+      }),
+      fetch("stock.json", { cache: "no-cache" }).then(function (res) {
+        if (!res.ok) throw new Error("No se pudo cargar stock.json");
+        return res.json();
       })
-      .then(function (data) {
+    ])
+      .then(function (resultados) {
+        var data = resultados[0];
+        var stock = resultados[1];
+
         NUMERO = (data.whatsapp && data.whatsapp.numero) || "";
-        PIEZAS = (data.galeria && Array.isArray(data.galeria.piezas)) ? data.galeria.piezas : [];
+        PIEZAS = (stock && Array.isArray(stock.piezas)) ? stock.piezas : [];
 
         renderTextos(data);
         renderCatalogo();

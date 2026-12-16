@@ -44,9 +44,7 @@
         "descripcion": "Macramé azul y cuentas en amarillo y blanco con estrellas de mar doradas: una pieza alegre, veraniega y tejida a mano.",
         "imagen": "assets/fotos/pieza-01.jpg",
         "alt": "Collar Estrella de Mar de macramé azul con cuentas amarillas y blancas y dijes de estrella de mar dorados",
-        "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Collar Estrella de Mar.",
-        "precio": "Consultar",
-        "estado": "Stock"
+        "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Collar Estrella de Mar."
       },
       {
         "id": "pieza-02",
@@ -55,9 +53,7 @@
         "descripcion": "Cristal checo facetado en rojo, azul y transparente, con un corazón calado en oro y un pequeño trébol de la suerte.",
         "imagen": "assets/fotos/pieza-02.jpg",
         "alt": "Collar Cristal Checo con cuentas de cristal rojo, azul y transparente y dije de corazón calado en dorado",
-        "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Collar Cristal Checo.",
-        "precio": "Consultar",
-        "estado": "Stock"
+        "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Collar Cristal Checo."
       },
       {
         "id": "pieza-03",
@@ -66,9 +62,7 @@
         "descripcion": "Una cadena larga de turquesas y ágata carnelia con estrellas de mar y caracola: el aire del mar en tu día a día.",
         "imagen": "assets/fotos/pieza-03.jpg",
         "alt": "Collar Marea largo con turquesas, ágata carnelia y dijes dorados de estrella de mar y caracola",
-        "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Collar Marea.",
-        "precio": "Consultar",
-        "estado": "Stock"
+        "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Collar Marea."
       },
       {
         "id": "pieza-04",
@@ -77,9 +71,7 @@
         "descripcion": "Tres hilos de turquesas, coral y perlas con un corazón turquesa engastado en oro. Incluye zarcillos a juego.",
         "imagen": "assets/fotos/pieza-04.jpg",
         "alt": "Set Corazón Turquesa con collar de tres hilos de turquesas, coral y perlas y zarcillos dorados",
-        "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Set Corazón Turquesa.",
-        "precio": "Consultar",
-        "estado": "Stock"
+        "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Set Corazón Turquesa."
       },
       {
         "id": "pieza-05",
@@ -88,9 +80,7 @@
         "descripcion": "Tres capas de perlas blancas y lilas suspendidas en hilo dorado: una elegancia serena para ocasiones especiales.",
         "imagen": "assets/fotos/pieza-05.jpg",
         "alt": "Collar de tres capas con perlas blancas y lilas ensartadas en hilo dorado",
-        "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Collar Perlas en Capas.",
-        "precio": "Consultar",
-        "estado": "Stock"
+        "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Collar Perlas en Capas."
       },
       {
         "id": "pieza-06",
@@ -99,9 +89,7 @@
         "descripcion": "Pulsera de macramé tejida a mano con un trébol dorado y una perla: un detalle de buena suerte para todos los días.",
         "imagen": "assets/fotos/pieza-06.jpg",
         "alt": "Pulsera Trébol de macramé marrón con dije de trébol dorado y perla",
-        "mensajeWhatsApp": "Hola AR Creaciones, me interesa la Pulsera Trébol.",
-        "precio": "Consultar",
-        "estado": "Stock"
+        "mensajeWhatsApp": "Hola AR Creaciones, me interesa la Pulsera Trébol."
       },
       {
         "id": "pieza-07",
@@ -110,9 +98,7 @@
         "descripcion": "Collar y zarcillos a juego: cuentas negras brillantes y un trébol calado en oro que se lleva de día o de noche.",
         "imagen": "assets/fotos/pieza-07.jpg",
         "alt": "Set Trébol Negro: collar de cadena dorada con cuentas de ónix negro y dije trébol calado, junto a sus zarcillos",
-        "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Set Trébol Negro.",
-        "precio": "Consultar",
-        "estado": "Stock"
+        "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Set Trébol Negro."
       },
       {
         "id": "pieza-08",
@@ -121,9 +107,7 @@
         "descripcion": "Siete brazaletes de macramé, uno para cada día de la semana, en rosa, turquesa, marfil, rojo y azul con cuentas doradas.",
         "imagen": "assets/fotos/pieza-08.jpg",
         "alt": "Set de siete brazaletes de macramé en rosa, turquesa, marfil, rojo y azul con cuentas doradas y dijes de trébol",
-        "mensajeWhatsApp": "Hola AR Creaciones, me interesan los Brazaletes Semanarios.",
-        "precio": "Consultar",
-        "estado": "Stock"
+        "mensajeWhatsApp": "Hola AR Creaciones, me interesan los Brazaletes Semanarios."
       },
       {
         "id": "pieza-09",
@@ -132,9 +116,7 @@
         "descripcion": "Tres pulseras ajustables tejidas a mano, con piedras verdes, turquesas y ámbar y su dije de corazón.",
         "imagen": "assets/fotos/pieza-09.jpg",
         "alt": "Trío de pulseras de macramé con piedras verdes, turquesas y ámbar y dijes de corazón",
-        "mensajeWhatsApp": "Hola AR Creaciones, me interesan las pulseras Corazón.",
-        "precio": "Consultar",
-        "estado": "Stock"
+        "mensajeWhatsApp": "Hola AR Creaciones, me interesan las pulseras Corazón."
       }
     ]
   },

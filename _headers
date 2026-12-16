@@ -8,6 +8,9 @@
 /content.json
   Cache-Control: no-cache, must-revalidate
 
+/stock.json
+  Cache-Control: no-cache, must-revalidate
+
 # Fotos y vista previa: se revalidan para reflejar reemplazos con el mismo nombre
 /assets/fotos/*
   Cache-Control: public, max-age=0, must-revalidate
