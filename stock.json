@@ -30,7 +30,7 @@
       "imagen": "assets/fotos/pieza-03.jpg",
       "alt": "Collar Marea largo con turquesas, ágata carnelia y dijes dorados de estrella de mar y caracola",
       "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Collar Marea.",
-      "precio": "$32",
+      "precio": "$25",
       "estado": "Promoción"
     },
     {
@@ -41,8 +41,8 @@
       "imagen": "assets/fotos/pieza-04.jpg",
       "alt": "Set Corazón Turquesa con collar de tres hilos de turquesas, coral y perlas y zarcillos dorados",
       "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Set Corazón Turquesa.",
-      "precio": "$35",
-      "estado": "Promoción"
+      "precio": "$30",
+      "estado": "Stock"
     },
     {
       "id": "pieza-05",
@@ -52,8 +52,8 @@
       "imagen": "assets/fotos/pieza-05.jpg",
       "alt": "Collar de tres capas con perlas blancas y lilas ensartadas en hilo dorado",
       "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Collar Perlas en Capas.",
-      "precio": "$30",
-      "estado": "Promoción"
+      "precio": "$25",
+      "estado": "Stock"
     },
     {
       "id": "pieza-06",
@@ -63,7 +63,7 @@
       "imagen": "assets/fotos/pieza-06.jpg",
       "alt": "Pulsera Trébol de macramé marrón con dije de trébol dorado y perla",
       "mensajeWhatsApp": "Hola AR Creaciones, me interesa la Pulsera Trébol.",
-      "precio": "$25",
+      "precio": "$18",
       "estado": "Promoción"
     },
     {
@@ -74,19 +74,19 @@
       "imagen": "assets/fotos/pieza-07.jpg",
       "alt": "Set Trébol Negro: collar de cadena dorada con cuentas de ónix negro y dije trébol calado, junto a sus zarcillos",
       "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Set Trébol Negro.",
-      "precio": "$34",
+      "precio": "$28",
       "estado": "Stock"
     },
     {
       "id": "pieza-08",
-      "nombre": "Set Brazaletes Semanarios",
+      "nombre": "Brazaletes Semanarios",
       "materiales": "Macramé tejido a mano, cuentas doradas y dijes de trébol en dorado",
       "descripcion": "Siete brazaletes de macramé, uno para cada día de la semana, en rosa, turquesa, marfil, rojo y azul con cuentas doradas.",
       "imagen": "assets/fotos/pieza-08.jpg",
-      "alt": "Set de siete brazaletes de macramé en rosa, turquesa, marfil, rojo y azul con cuentas doradas y dijes de trébol",
+      "alt": "Brazalete de macramé en rosa, turquesa, marfil, rojo y azul con cuentas doradas y dijes de trébol",
       "mensajeWhatsApp": "Hola AR Creaciones, me interesan los Brazaletes Semanarios.",
-      "precio": "$33",
-      "estado": "Stock"
+      "precio": "$18",
+      "estado": "Promoción"
     },
     {
       "id": "pieza-09",
@@ -97,7 +97,7 @@
       "alt": "Trío de pulseras de macramé con piedras verdes, turquesas y ámbar y dijes de corazón",
       "mensajeWhatsApp": "Hola AR Creaciones, me interesan las pulseras Corazón.",
       "precio": "$27",
-      "estado": "Stock"
+      "estado": "Promoción"
     },
     {
       "id": "pieza-10",
@@ -107,7 +107,7 @@
       "imagen": "assets/fotos/pieza-10.jpg",
       "alt": "Collar Cascada Tierra con banda de macramé marrón e hilos de cuentas marrones y negras",
       "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Collar Cascada Tierra.",
-      "precio": "$35",
+      "precio": "$25",
       "estado": "Stock"
     },
     {
