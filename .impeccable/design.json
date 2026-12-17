@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T22:44:07.032Z",
+  "title": "Design System: AR Creaciones",
+  "extensions": {
+    "colorMeta": {
+      "papel-marfil": {
+        "role": "neutral",
+        "displayName": "Papel Marfil",
+        "canonical": "oklch(0.982 0.004 91.4)",
+        "tonalRamp": [
+          "oklch(0.15 0.001 91.4)",
+          "oklch(0.27 0.002 91.4)",
+          "oklch(0.39 0.003 91.4)",
+          "oklch(0.51 0.004 91.4)",
+          "oklch(0.63 0.004 91.4)",
+          "oklch(0.75 0.003 91.4)",
+          "oklch(0.86 0.002 91.4)",
+          "oklch(0.95 0.001 91.4)"
+        ]
+      },
+      "blanco-papel": {
+        "role": "neutral",
+        "displayName": "Blanco Papel",
+        "canonical": "oklch(1.000 0.000 89.9)",
+        "tonalRamp": [
+          "oklch(0.15 0.000 89.9)",
+          "oklch(0.27 0.000 89.9)",
+          "oklch(0.39 0.000 89.9)",
+          "oklch(0.51 0.000 89.9)",
+          "oklch(0.63 0.000 89.9)",
+          "oklch(0.75 0.000 89.9)",
+          "oklch(0.86 0.000 89.9)",
+          "oklch(0.95 0.000 89.9)"
+        ]
+      },
+      "piedra-caliza": {
+        "role": "neutral",
+        "displayName": "Piedra Caliza",
+        "canonical": "oklch(0.964 0.005 95.1)",
+        "tonalRamp": [
+          "oklch(0.15 0.002 95.1)",
+          "oklch(0.27 0.003 95.1)",
+          "oklch(0.39 0.004 95.1)",
+          "oklch(0.51 0.005 95.1)",
+          "oklch(0.63 0.005 95.1)",
+          "oklch(0.75 0.004 95.1)",
+          "oklch(0.86 0.003 95.1)",
+          "oklch(0.95 0.002 95.1)"
+        ]
+      },
+      "lino-crudo": {
+        "role": "neutral",
+        "displayName": "Lino Crudo",
+        "canonical": "oklch(0.914 0.014 84.6)",
+        "tonalRamp": [
+          "oklch(0.15 0.005 84.6)",
+          "oklch(0.27 0.008 84.6)",
+          "oklch(0.39 0.011 84.6)",
+          "oklch(0.51 0.014 84.6)",
+          "oklch(0.63 0.013 84.6)",
+          "oklch(0.75 0.010 84.6)",
+          "oklch(0.86 0.007 84.6)",
+          "oklch(0.95 0.005 84.6)"
+        ]
+      },
+      "tinta-imprenta": {
+        "role": "neutral",
+        "displayName": "Tinta de Imprenta",
+        "canonical": "oklch(0.260 0.000 89.9)",
+        "tonalRamp": [
+          "oklch(0.15 0.000 89.9)",
+          "oklch(0.27 0.000 89.9)",
+          "oklch(0.39 0.000 89.9)",
+          "oklch(0.51 0.000 89.9)",
+          "oklch(0.63 0.000 89.9)",
+          "oklch(0.75 0.000 89.9)",
+          "oklch(0.86 0.000 89.9)",
+          "oklch(0.95 0.000 89.9)"
+        ]
+      },
+      "gris-piedra": {
+        "role": "neutral",
+        "displayName": "Gris Piedra",
+        "canonical": "oklch(0.515 0.018 73.5)",
+        "tonalRamp": [
+          "oklch(0.15 0.006 73.5)",
+          "oklch(0.27 0.010 73.5)",
+          "oklch(0.39 0.014 73.5)",
+          "oklch(0.51 0.017 73.5)",
+          "oklch(0.63 0.016 73.5)",
+          "oklch(0.75 0.012 73.5)",
+          "oklch(0.86 0.009 73.5)",
+          "oklch(0.95 0.006 73.5)"
+        ]
+      },
+      "trebol": {
+        "role": "primary",
+        "displayName": "Trébol",
+        "canonical": "oklch(0.560 0.134 152.5)",
+        "tonalRamp": [
+          "oklch(0.15 0.045 152.5)",
+          "oklch(0.27 0.071 152.5)",
+          "oklch(0.39 0.098 152.5)",
+          "oklch(0.51 0.125 152.5)",
+          "oklch(0.63 0.116 152.5)",
+          "oklch(0.75 0.089 152.5)",
+          "oklch(0.86 0.065 152.5)",
+          "oklch(0.95 0.045 152.5)"
+        ]
+      },
+      "trebol-profundo": {
+        "role": "primary",
+        "displayName": "Trébol Profundo",
+        "canonical": "oklch(0.467 0.110 153.0)",
+        "tonalRamp": [
+          "oklch(0.15 0.037 153.0)",
+          "oklch(0.27 0.058 153.0)",
+          "oklch(0.39 0.080 153.0)",
+          "oklch(0.51 0.102 153.0)",
+          "oklch(0.63 0.095 153.0)",
+          "oklch(0.75 0.073 153.0)",
+          "oklch(0.86 0.053 153.0)",
+          "oklch(0.95 0.037 153.0)"
+        ]
+      },
+      "cacao-caracas": {
+        "role": "neutral",
+        "displayName": "Cacao de Caracas",
+        "canonical": "oklch(0.411 0.037 60.1)",
+        "tonalRamp": [
+          "oklch(0.15 0.012 60.1)",
+          "oklch(0.27 0.020 60.1)",
+          "oklch(0.39 0.027 60.1)",
+          "oklch(0.51 0.035 60.1)",
+          "oklch(0.63 0.032 60.1)",
+          "oklch(0.75 0.025 60.1)",
+          "oklch(0.86 0.018 60.1)",
+          "oklch(0.95 0.012 60.1)"
+        ]
+      },
+      "cacao-tostado": {
+        "role": "neutral",
+        "displayName": "Cacao Tostado",
+        "canonical": "oklch(0.256 0.018 55.5)",
+        "tonalRamp": [
+          "oklch(0.15 0.006 55.5)",
+          "oklch(0.27 0.009 55.5)",
+          "oklch(0.39 0.013 55.5)",
+          "oklch(0.51 0.016 55.5)",
+          "oklch(0.63 0.015 55.5)",
+          "oklch(0.75 0.012 55.5)",
+          "oklch(0.86 0.009 55.5)",
+          "oklch(0.95 0.006 55.5)"
+        ]
+      },
+      "pan-de-oro": {
+        "role": "secondary",
+        "displayName": "Pan de Oro",
+        "canonical": "oklch(0.614 0.100 77.3)",
+        "tonalRamp": [
+          "oklch(0.15 0.033 77.3)",
+          "oklch(0.27 0.054 77.3)",
+          "oklch(0.39 0.074 77.3)",
+          "oklch(0.51 0.094 77.3)",
+          "oklch(0.63 0.087 77.3)",
+          "oklch(0.75 0.067 77.3)",
+          "oklch(0.86 0.049 77.3)",
+          "oklch(0.95 0.033 77.3)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Solo el h1 del hero; Cormorant 400 con itálica Trébol de énfasis."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Títulos h2 de sección y el h1 de pedido.html."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Nombres de pieza en tarjetas de galería y pedido."
+      },
+      "quote": {
+        "displayName": "Quote",
+        "purpose": "Cita de marca en Cormorant itálica con filete Pan de Oro."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto base de párrafos en Inter 400 / 1.7."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Párrafo introductorio del hero en Gris Piedra."
+      },
+      "eyebrow": {
+        "displayName": "Eyebrow",
+        "purpose": "Etiqueta de sección en versalitas Pan de Oro con filete de 28px."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Botones, enlaces de nav y etiquetas de formulario en versalitas Inter 500."
+      }
+    },
+    "shadows": [
+      {
+        "name": "clover-badge",
+        "value": "0 10px 30px rgba(90, 70, 54, 0.08)",
+        "purpose": "Sello circular de 58px sobre la foto del hero."
+      },
+      {
+        "name": "order-check",
+        "value": "0 2px 8px rgba(42, 33, 27, 0.08)",
+        "purpose": "Círculo de check de 27px en la tarjeta de pedido."
+      },
+      {
+        "name": "order-card-selected-ring",
+        "value": "0 0 0 2px rgba(31, 138, 76, 0.16)",
+        "purpose": "Halo de 2px alrededor de la pieza seleccionada."
+      },
+      {
+        "name": "mobile-nav-panel",
+        "value": "0 20px 40px rgba(42, 33, 27, 0.06)",
+        "purpose": "Panel del menú móvil desplegado en ≤820px."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-standard",
+        "value": "cubic-bezier(0.22, 0.61, 0.36, 1)",
+        "purpose": "Curva única para hover, foco, menú y reveals."
+      },
+      {
+        "name": "duration-fast",
+        "value": "0.22s",
+        "purpose": "Check de selección en la tarjeta de pedido."
+      },
+      {
+        "name": "duration-base",
+        "value": "0.35s",
+        "purpose": "Botones, header, menú móvil y fadeIn del lightbox."
+      },
+      {
+        "name": "duration-slow",
+        "value": "0.5s",
+        "purpose": "Overlay de la tarjeta de galería."
+      },
+      {
+        "name": "reveal",
+        "value": "opacity 0 → 1, translateY(26px) → 0, 0.9s ease-standard",
+        "purpose": "Aparición de bloques .reveal con retardos 80/120/160ms."
+      },
+      {
+        "name": "reveal-stagger",
+        "value": "80ms / 120ms / 160ms vía --delay",
+        "purpose": "Escalonado de entrada entre tarjetas y columnas."
+      },
+      {
+        "name": "hover-lift",
+        "value": "translateY(-2px)",
+        "purpose": "Botones y tarjetas de pedido en hover; vuelve a 0 en active."
+      },
+      {
+        "name": "image-zoom",
+        "value": "hero 1.02 (1.4s) / tarjeta 1.045 (1.1s) / pedido 1.035 (0.8s)",
+        "purpose": "Zoom suave de fotos en hover."
+      },
+      {
+        "name": "marquee",
+        "value": "translateX(-50%), 38s linear infinite",
+        "purpose": "Franja de mensajes en bucle continuo con pista duplicada."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation-duration y transition-duration 0.001ms !important",
+        "purpose": "Bajo prefers-reduced-motion los reveals quedan visibles y el scroll vuelve a auto."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "620px",
+        "purpose": "Contenedor a 1.1rem por lado, galería 2-up compacta, footer a 1 columna, acciones apiladas."
+      },
+      {
+        "name": "nav",
+        "value": "820px",
+        "purpose": "Menú móvil desplegable; header de 104px a 92px; tagline oculta."
+      },
+      {
+        "name": "order-grid",
+        "value": "1000px",
+        "purpose": "Catálogo de pedido de 4 a 2 columnas."
+      },
+      {
+        "name": "tablet",
+        "value": "1024px",
+        "purpose": "Hero y La marca a una columna; galería a 2 columnas; footer a 2 columnas."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Acción principal: relleno Trébol, versalitas blancas y radio de 2px.",
+      "html": "<button class=\"ds-btn ds-btn-primary\" type=\"button\">Ver piezas</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; padding: 1rem 1.9rem; font-family: \"Inter\", system-ui, sans-serif; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.18em; line-height: 1.7; text-transform: uppercase; white-space: nowrap; border: 1px solid transparent; border-radius: 2px; cursor: pointer; transition: background-color 0.35s cubic-bezier(0.22, 0.61, 0.36, 1), color 0.35s cubic-bezier(0.22, 0.61, 0.36, 1), border-color 0.35s cubic-bezier(0.22, 0.61, 0.36, 1), transform 0.35s cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-btn-primary { background: #1f8a4c; color: #ffffff; border-color: #1f8a4c; }\n.ds-btn-primary:hover { background: #176b3b; border-color: #176b3b; transform: translateY(-2px); }\n.ds-btn-primary:active { background: #176b3b; transform: translateY(0); }\n.ds-btn-primary:focus-visible { outline: 1.5px solid #1f8a4c; outline-offset: 4px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Acción secundaria en contorno fino: texto Cacao de Caracas y borde #D6CEC1.",
+      "html": "<button class=\"ds-btn-ghost\" type=\"button\">Enviar DM en Instagram</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; padding: 1rem 1.9rem; font-family: \"Inter\", system-ui, sans-serif; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.18em; line-height: 1.7; text-transform: uppercase; white-space: nowrap; background: transparent; color: #5a4636; border: 1px solid #d6cec1; border-radius: 2px; cursor: pointer; transition: background-color 0.35s cubic-bezier(0.22, 0.61, 0.36, 1), color 0.35s cubic-bezier(0.22, 0.61, 0.36, 1), border-color 0.35s cubic-bezier(0.22, 0.61, 0.36, 1), transform 0.35s cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-btn-ghost:hover { border-color: #5a4636; background: rgba(90, 70, 54, 0.05); transform: translateY(-2px); }\n.ds-btn-ghost:active { transform: translateY(0); }\n.ds-btn-ghost:focus-visible { outline: 1.5px solid #1f8a4c; outline-offset: 4px; }"
+    },
+    {
+      "name": "Eyebrow Label",
+      "kind": "custom",
+      "description": "Etiqueta de sección en versalitas Pan de Oro precedida por un filete de 28px.",
+      "html": "<p class=\"ds-eyebrow\">Colección seleccionada</p>",
+      "css": ".ds-eyebrow { display: flex; align-items: center; gap: 0.85rem; margin: 0 0 1.4rem; font-family: \"Inter\", system-ui, sans-serif; font-size: 0.68rem; font-weight: 500; letter-spacing: 0.26em; line-height: 1.7; text-transform: uppercase; color: #a67c37; }\n.ds-eyebrow::before { content: \"\"; width: 28px; height: 1px; background: #a67c37; flex: none; }"
+    },
+    {
+      "name": "Marquee Strip",
+      "kind": "custom",
+      "description": "Franja editorial en Blanco Papel con mensajes en versalitas separados por puntos Trébol.",
+      "html": "<div class=\"ds-marquee\" aria-hidden=\"true\">\n  <div class=\"ds-marquee-track\">\n    <span>Hecho a mano</span><span class=\"ds-marquee-dot\"></span>\n    <span>Cristales y perlas</span><span class=\"ds-marquee-dot\"></span>\n    <span>Piezas únicas</span><span class=\"ds-marquee-dot\"></span>\n    <span>Hecho a mano</span><span class=\"ds-marquee-dot\"></span>\n    <span>Cristales y perlas</span><span class=\"ds-marquee-dot\"></span>\n    <span>Piezas únicas</span><span class=\"ds-marquee-dot\"></span>\n  </div>\n</div>",
+      "css": ".ds-marquee { display: flex; overflow: hidden; width: 100%; padding: 0.95rem 0; background: #ffffff; border-top: 1px solid #e7e2d8; border-bottom: 1px solid #e7e2d8; }\n.ds-marquee-track { display: flex; align-items: center; gap: 2.4rem; flex: none; padding-right: 2.4rem; animation: ds-marquee 38s linear infinite; }\n.ds-marquee-track span { font-family: \"Inter\", system-ui, sans-serif; font-size: 0.64rem; font-weight: 500; letter-spacing: 0.28em; text-transform: uppercase; color: #5a4636; white-space: nowrap; }\n.ds-marquee-track .ds-marquee-dot { width: 4px; height: 4px; border-radius: 50%; background: #1f8a4c; flex: none; }\n@keyframes ds-marquee { to { transform: translateX(-50%); } }\n@media (prefers-reduced-motion: reduce) { .ds-marquee-track { animation: none; } }"
+    },
+    {
+      "name": "Gallery Piece Card",
+      "kind": "card",
+      "description": "Tarjeta de pieza con foto 4/5, overlay 'Ver detalle' al hover y ficha en serif.",
+      "html": "<article class=\"ds-piece-card\">\n  <button class=\"ds-piece-media\" type=\"button\" aria-label=\"Ver detalle de Collar Marea\">\n    <span class=\"ds-piece-photo\"></span>\n    <span class=\"ds-piece-overlay\"><span>Ver detalle</span></span>\n  </button>\n  <div class=\"ds-piece-info\">\n    <h3>Collar Marea</h3>\n    <p>Turquesas, ágata carnelia y dijes dorados de estrella de mar y caracola.</p>\n    <a class=\"ds-piece-link\" href=\"#\">Consultar <span aria-hidden=\"true\">↗</span></a>\n  </div>\n</article>",
+      "css": ".ds-piece-card { width: 100%; max-width: 300px; font-family: \"Inter\", system-ui, sans-serif; }\n.ds-piece-media { position: relative; display: block; width: 100%; aspect-ratio: 4 / 5; padding: 0; overflow: hidden; border: 0; border-radius: 2px; background: #f4f3ef; cursor: pointer; }\n.ds-piece-photo { position: absolute; inset: 0; background: radial-gradient(60% 50% at 50% 42%, #e6dccb 0%, #f4f3ef 72%); transition: transform 1.1s cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-piece-media:hover .ds-piece-photo, .ds-piece-media:focus-visible .ds-piece-photo { transform: scale(1.045); }\n.ds-piece-media:active .ds-piece-photo { transform: scale(1.02); }\n.ds-piece-media:focus-visible { outline: 1.5px solid #1f8a4c; outline-offset: 4px; }\n.ds-piece-overlay { position: absolute; inset: 0; display: grid; place-items: center; background: linear-gradient(to top, rgba(42, 33, 27, 0.34), rgba(42, 33, 27, 0.06)); opacity: 0; transition: opacity 0.5s cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-piece-overlay span { padding: 0.8rem 1.4rem; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: #faf9f6; border: 1px solid rgba(250, 249, 246, 0.7); border-radius: 2px; background: rgba(42, 33, 27, 0.18); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); transform: translateY(8px); transition: transform 0.5s cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-piece-media:hover .ds-piece-overlay, .ds-piece-media:focus-visible .ds-piece-overlay { opacity: 1; }\n.ds-piece-media:hover .ds-piece-overlay span, .ds-piece-media:focus-visible .ds-piece-overlay span { transform: translateY(0); }\n.ds-piece-info { display: grid; gap: 0.15rem; padding-top: 1.15rem; }\n.ds-piece-info h3 { margin: 0; font-family: \"Cormorant Garamond\", Georgia, serif; font-size: 1.35rem; font-weight: 400; line-height: 1.05; letter-spacing: -0.01em; color: #5a4636; }\n.ds-piece-info p { margin: 0; font-size: 0.78rem; letter-spacing: 0.04em; line-height: 1.7; color: #6e665c; }\n.ds-piece-link { display: inline-flex; align-items: center; gap: 0.4rem; width: fit-content; margin-top: 0.55rem; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; text-decoration: none; color: #1f8a4c; border-bottom: 1px solid transparent; transition: border-color 0.3s cubic-bezier(0.22, 0.61, 0.36, 1), gap 0.3s cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-piece-link:hover { border-bottom-color: #1f8a4c; gap: 0.65rem; }\n.ds-piece-link:focus-visible { outline: 1.5px solid #1f8a4c; outline-offset: 4px; }"
+    },
+    {
+      "name": "Order Card",
+      "kind": "card",
+      "refersTo": "order-card",
+      "description": "Tarjeta seleccionable del catálogo de pedido con badge de estado, check circular y borde Trébol al seleccionar.",
+      "html": "<label class=\"ds-order-card ds-is-selected\">\n  <input class=\"ds-order-input\" type=\"checkbox\" checked />\n  <span class=\"ds-order-check\" aria-hidden=\"true\"></span>\n  <span class=\"ds-order-media\"></span>\n  <span class=\"ds-order-info\">\n    <span class=\"ds-order-badge ds-order-badge--promo\">Promoción</span>\n    <span class=\"ds-order-name\">Collar Marea</span>\n    <span class=\"ds-order-price\">Precio: <strong>$25</strong></span>\n  </span>\n</label>",
+      "css": ".ds-order-card { position: relative; display: flex; flex-direction: column; box-sizing: border-box; width: 220px; padding: 0.55rem; background: #ffffff; border: 1px solid #e7e2d8; border-radius: 2px; cursor: pointer; font-family: \"Inter\", system-ui, sans-serif; transition: border-color 0.3s cubic-bezier(0.22, 0.61, 0.36, 1), box-shadow 0.3s cubic-bezier(0.22, 0.61, 0.36, 1), transform 0.3s cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-order-card:hover { border-color: #cfc6b7; transform: translateY(-2px); }\n.ds-order-card:active { transform: translateY(0); }\n.ds-order-card:focus-within { outline: 1.5px solid #1f8a4c; outline-offset: 3px; }\n.ds-order-card.ds-is-selected { border-color: #1f8a4c; box-shadow: 0 0 0 2px rgba(31, 138, 76, 0.16); }\n.ds-order-input { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }\n.ds-order-check { position: absolute; top: 0.9rem; right: 0.9rem; z-index: 2; display: grid; place-items: center; width: 27px; height: 27px; border: 1px solid rgba(90, 70, 54, 0.25); border-radius: 50%; background: rgba(250, 249, 246, 0.92); box-shadow: 0 2px 8px rgba(42, 33, 27, 0.08); }\n.ds-order-check::after { content: \"\"; width: 11px; height: 11px; border-radius: 50%; background: #1f8a4c; transform: scale(0); transition: transform 0.22s cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-order-card.ds-is-selected .ds-order-check::after { transform: scale(1); }\n.ds-order-media { display: block; height: 168px; border-radius: 2px; background: radial-gradient(60% 55% at 50% 45%, #e6dccb 0%, #f4f3ef 72%); }\n.ds-order-info { display: flex; flex-direction: column; gap: 0.28rem; padding: 0.72rem 0.25rem 0.28rem; }\n.ds-order-badge { width: fit-content; padding: 0.18rem 0.42rem; border: 1px solid rgba(166, 124, 55, 0.4); border-radius: 2px; font-size: 0.54rem; font-weight: 500; letter-spacing: 0.16em; line-height: 1.4; text-transform: uppercase; color: #a67c37; }\n.ds-order-badge--promo { border-color: rgba(31, 138, 76, 0.35); background: rgba(31, 138, 76, 0.07); color: #1f8a4c; }\n.ds-order-name { font-family: \"Cormorant Garamond\", Georgia, serif; font-size: 1.12rem; line-height: 1.2; color: #5a4636; }\n.ds-order-price { font-size: 0.8rem; color: #6e665c; }\n.ds-order-price strong { font-weight: 500; color: #5a4636; }"
+    },
+    {
+      "name": "Order Badge",
+      "kind": "chip",
+      "refersTo": "order-badge",
+      "description": "Micro-etiqueta de estado: neutra en Pan de Oro o de promoción en Trébol.",
+      "html": "<span class=\"ds-badge\">Stock</span>\n<span class=\"ds-badge ds-badge--promo\">Promoción</span>",
+      "css": ".ds-badge { display: inline-block; width: fit-content; padding: 0.18rem 0.42rem; border: 1px solid rgba(166, 124, 55, 0.4); border-radius: 2px; background: transparent; font-family: \"Inter\", system-ui, sans-serif; font-size: 0.54rem; font-weight: 500; letter-spacing: 0.16em; line-height: 1.4; text-transform: uppercase; color: #a67c37; }\n.ds-badge--promo { border-color: rgba(31, 138, 76, 0.35); background: rgba(31, 138, 76, 0.07); color: #1f8a4c; }"
+    },
+    {
+      "name": "Checkout Panel",
+      "kind": "custom",
+      "refersTo": "order-checkout",
+      "description": "Panel Piedra Caliza para enviar la cotización por WhatsApp: contador, textarea y acciones.",
+      "html": "<section class=\"ds-checkout\">\n  <div class=\"ds-checkout-head\">\n    <div>\n      <p class=\"ds-checkout-eyebrow\">Tu selección</p>\n      <h2>Enviar cotización</h2>\n    </div>\n    <p class=\"ds-checkout-count\"><strong>2</strong> piezas seleccionadas</p>\n  </div>\n  <label class=\"ds-checkout-label\" for=\"ds-order-message\">Mensaje (opcional)</label>\n  <textarea class=\"ds-checkout-textarea\" id=\"ds-order-message\" rows=\"3\" placeholder=\"Cuéntame si lo preparo para regalo…\"></textarea>\n  <div class=\"ds-checkout-actions\">\n    <button class=\"ds-checkout-send\" type=\"button\">Enviar por WhatsApp</button>\n    <button class=\"ds-checkout-clear\" type=\"button\">Limpiar selección</button>\n  </div>\n  <p class=\"ds-checkout-help ds-checkout-help--ready\">Listo: al enviar se abrirá WhatsApp con tu selección y tu mensaje.</p>\n</section>",
+      "css": ".ds-checkout { box-sizing: border-box; width: 100%; max-width: 620px; padding: clamp(1.4rem, 3.5vw, 2.4rem); background: #f4f3ef; border: 1px solid #e7e2d8; border-radius: 2px; font-family: \"Inter\", system-ui, sans-serif; color: #242424; }\n.ds-checkout-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; flex-wrap: wrap; margin-bottom: 1.6rem; }\n.ds-checkout-eyebrow { display: flex; align-items: center; gap: 0.85rem; margin: 0; font-size: 0.68rem; font-weight: 500; letter-spacing: 0.26em; line-height: 1.7; text-transform: uppercase; color: #a67c37; }\n.ds-checkout-eyebrow::before { content: \"\"; width: 28px; height: 1px; background: #a67c37; }\n.ds-checkout-head h2 { margin: 0.5rem 0 0; font-family: \"Cormorant Garamond\", Georgia, serif; font-size: clamp(1.8rem, 3vw, 2.5rem); font-weight: 400; line-height: 1.05; letter-spacing: -0.01em; color: #5a4636; }\n.ds-checkout-count { margin: 0; font-size: 0.74rem; letter-spacing: 0.08em; color: #6e665c; }\n.ds-checkout-count strong { margin-right: 0.2rem; font-family: \"Cormorant Garamond\", Georgia, serif; font-size: 1.6rem; font-weight: 500; color: #1f8a4c; }\n.ds-checkout-label { display: block; margin-bottom: 0.45rem; font-size: 0.7rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #5a4636; }\n.ds-checkout-textarea { display: block; box-sizing: border-box; width: 100%; min-height: 100px; padding: 0.9rem 1rem; resize: vertical; border: 1px solid #d6cec1; border-radius: 2px; background: #faf9f6; color: #242424; font: inherit; font-size: 0.9rem; line-height: 1.7; }\n.ds-checkout-textarea::placeholder { color: #9a9185; }\n.ds-checkout-textarea:focus-visible { outline: 1.5px solid #1f8a4c; outline-offset: 2px; }\n.ds-checkout-actions { display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; margin-top: 1.2rem; }\n.ds-checkout-send { display: inline-flex; align-items: center; justify-content: center; padding: 1rem 1.9rem; border: 1px solid #1f8a4c; border-radius: 2px; background: #1f8a4c; color: #ffffff; font-family: inherit; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.18em; line-height: 1.7; text-transform: uppercase; cursor: pointer; transition: background-color 0.35s cubic-bezier(0.22, 0.61, 0.36, 1), border-color 0.35s cubic-bezier(0.22, 0.61, 0.36, 1), transform 0.35s cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-checkout-send:hover { background: #176b3b; border-color: #176b3b; transform: translateY(-2px); }\n.ds-checkout-send:active { transform: translateY(0); }\n.ds-checkout-send:focus-visible { outline: 1.5px solid #1f8a4c; outline-offset: 4px; }\n.ds-checkout-clear { padding: 0 0 2px; border: 0; border-bottom: 1px solid transparent; background: transparent; color: #6e665c; font-family: inherit; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer; transition: color 0.3s cubic-bezier(0.22, 0.61, 0.36, 1), border-color 0.3s cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-checkout-clear:hover { color: #5a4636; border-bottom-color: #5a4636; }\n.ds-checkout-clear:focus-visible { outline: 1.5px solid #1f8a4c; outline-offset: 4px; }\n.ds-checkout-help { margin: 0.9rem 0 0; font-size: 0.75rem; color: #6e665c; }\n.ds-checkout-help--ready { color: #1f8a4c; }"
+    },
+    {
+      "name": "Site Header",
+      "kind": "nav",
+      "refersTo": "site-header",
+      "description": "Barra fija translúcida con blur, marca en serif y navegación en versalitas con subrayado Trébol.",
+      "html": "<header class=\"ds-header\">\n  <a class=\"ds-brand\" href=\"#\" aria-label=\"AR Creaciones, ir al inicio\">\n    <span class=\"ds-brand-name\">AR <em>Creaciones</em></span>\n  </a>\n  <nav class=\"ds-nav\" aria-label=\"Navegación principal\">\n    <a href=\"#\">Colección</a>\n    <a href=\"#\">La marca</a>\n    <a href=\"#\">Contacto</a>\n    <a href=\"#\">Promoción y Stock</a>\n  </nav>\n</header>",
+      "css": ".ds-header { position: relative; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 2rem; width: 100%; max-width: 760px; height: 104px; padding: 0 1.5rem; background: rgba(250, 249, 246, 0.94); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom: 1px solid #e7e2d8; font-family: \"Inter\", system-ui, sans-serif; }\n.ds-brand { display: flex; align-items: center; gap: 0.9rem; text-decoration: none; }\n.ds-brand-name { font-family: \"Cormorant Garamond\", Georgia, serif; font-size: 1.42rem; font-weight: 500; letter-spacing: 0.06em; line-height: 1; color: #5a4636; white-space: nowrap; }\n.ds-brand-name em { font-weight: 400; font-style: italic; letter-spacing: 0.02em; }\n.ds-brand:focus-visible { outline: 1.5px solid #1f8a4c; outline-offset: 4px; }\n.ds-nav { display: flex; align-items: center; gap: 2.2rem; flex-wrap: wrap; }\n.ds-nav a { position: relative; padding: 0.4rem 0; font-size: 0.7rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; text-decoration: none; color: #5a4636; }\n.ds-nav a::after { content: \"\"; position: absolute; left: 0; bottom: 0; width: 100%; height: 1px; background: #1f8a4c; transform: scaleX(0); transform-origin: right; transition: transform 0.4s cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-nav a:hover::after { transform: scaleX(1); transform-origin: left; }\n.ds-nav a:focus-visible { outline: 1.5px solid #1f8a4c; outline-offset: 4px; }"
+    },
+    {
+      "name": "Lightbox Dialog",
+      "kind": "custom",
+      "description": "Visor oscuro sobre papel para ver la pieza en detalle, con cierre circular y caption en serif.",
+      "html": "<div class=\"ds-lightbox\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Vista de la pieza\">\n  <button class=\"ds-lightbox-close\" type=\"button\" aria-label=\"Cerrar vista\">×</button>\n  <figure class=\"ds-lightbox-figure\">\n    <div class=\"ds-lightbox-photo\" role=\"img\" aria-label=\"Collar Marea\"></div>\n    <figcaption>\n      <strong>Collar Marea</strong>\n      <span>Turquesas, ágata carnelia y dijes dorados</span>\n    </figcaption>\n  </figure>\n</div>",
+      "css": ".ds-lightbox { position: relative; box-sizing: border-box; display: flex; align-items: center; justify-content: center; width: 100%; max-width: 620px; min-height: 420px; padding: 2rem; background: rgba(26, 21, 17, 0.92); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); font-family: \"Inter\", system-ui, sans-serif; animation: ds-fade-in 0.35s cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-lightbox-close { position: absolute; top: 1.2rem; right: 1.5rem; width: 46px; height: 46px; padding: 0; font-size: 1.9rem; line-height: 1; color: #faf9f6; background: transparent; border: 1px solid rgba(250, 249, 246, 0.25); border-radius: 50%; cursor: pointer; transition: background-color 0.3s cubic-bezier(0.22, 0.61, 0.36, 1), border-color 0.3s cubic-bezier(0.22, 0.61, 0.36, 1); }\n.ds-lightbox-close:hover { background: rgba(250, 249, 246, 0.1); border-color: rgba(250, 249, 246, 0.5); }\n.ds-lightbox-close:active { background: rgba(250, 249, 246, 0.16); }\n.ds-lightbox-close:focus-visible { outline: 1.5px solid #1f8a4c; outline-offset: 4px; }\n.ds-lightbox-figure { margin: 0; max-width: min(420px, 88%); text-align: center; }\n.ds-lightbox-photo { width: 100%; aspect-ratio: 4 / 5; border-radius: 2px; background: radial-gradient(60% 50% at 50% 42%, #e6dccb 0%, #faf9f6 75%); }\n.ds-lightbox-figure figcaption { display: grid; gap: 0.2rem; margin-top: 1.2rem; }\n.ds-lightbox-figure strong { font-family: \"Cormorant Garamond\", Georgia, serif; font-size: 1.5rem; font-weight: 400; color: #faf9f6; }\n.ds-lightbox-figure span { font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(250, 249, 246, 0.6); }\n@keyframes ds-fade-in { from { opacity: 0; } to { opacity: 1; } }\n@media (prefers-reduced-motion: reduce) { .ds-lightbox { animation: none; } .ds-lightbox-close { transition: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "El Taller Iluminado",
+    "overview": "AR Creaciones se ve como un taller de joyería artesanal bañado de luz de día: una mesa de papel marfil donde los cristales, las perlas y las piedras naturales brillan sin artificios, y donde el verde trébol y el pan de oro aparecen como pequeños hallazgos de la mano de Alexa. El sitio no imita una vitrina de lujo ni una tienda por departamentos; se comporta como una hoja editorial bien compuesta que deja que la foto de la pieza y el aire alrededor hagan el trabajo.\n\nCálido, sereno y confiado: el sistema usa una serif de alto contraste (Cormorant Garamond) para los momentos expresivos, con itálicas en Trébol como único gesto de color en los titulares, e Inter en versalitas espaciadas para las etiquetas y acciones. La jerarquía se construye con escala, espacio y filetes de 1px, no con sombras ni adornos.\n\nReferencia externa nombrada por el cliente: **La Pájara Pinta**. Anti-referencias confirmadas: nada de lujo recargado ni brillos (sin negro + oro, degradados llamativos, neones, sombras pesadas ni tarjetas muy redondeadas); nada de e-commerce genérico (sin insignias de descuento estridentes, banners de urgencia, estética de marketplace ni carrito); nada de minimalismo frío (sin blanco puro dominante, negro puro, todo-sans ni paleta tecnológica gris-azul).",
+    "keyCharacteristics": [
+      "Papel Marfil (#FAF9F6) como campo base y Piedra Caliza (#F4F3EF) para cortes tonales de sección; Cacao Tostado (#2A211B) solo en el pie de página y en overlays oscuros.",
+      "Cormorant Garamond (400/500) para titulares, nombres de pieza y citas; Inter (300–600) para cuerpo, etiquetas y controles.",
+      "Etiquetas en versalitas: Inter 500, mayúsculas, tracking 0.14em–0.28em, casi siempre precedidas por un filete de 28px.",
+      "Rectángulos de radio 2px; los círculos quedan reservados para puntos, anillos decorativos, la insignia del trébol y controles circulares.",
+      "Verde Trébol (#1F8A4C) como acción y énfasis; Pan de Oro (#A67C37) como hilo artesanal fino; nunca como fondos extensos.",
+      "Profundidad plana por capas tonales y bordes de 1px; sombra solo en elementos flotantes o seleccionados y elevación hover máxima de 2px.",
+      "Movimiento contenido: ease `cubic-bezier(0.22, 0.61, 0.36, 1)`, reveals de 0.9s con `translateY(26px)` y soporte completo de `prefers-reduced-motion`."
+    ],
+    "rules": [
+      {
+        "name": "The Trébol Is a Verb Rule",
+        "body": "El verde Trébol solo aparece para actuar o enfatizar: botones primarios, itálicas de titular, selección, foco y enlaces. Prueba de auditoría: si una superficie verde grande no es un botón primario, es sospechosa.",
+        "section": "colors"
+      },
+      {
+        "name": "The Pan de Oro Thread Rule",
+        "body": "El Pan de Oro se usa como hilo, nunca como sábana: filetes, números, eyebrows, bordes de insignia y subrayados de 1–2px. No rellena fondos ni se usa para texto largo.",
+        "section": "colors"
+      },
+      {
+        "name": "The Italic Accent Rule",
+        "body": "El énfasis dentro de un titular serif es siempre una itálica de Cormorant en Trébol, nunca negrita ni Pan de Oro; en el hero, además, lleva un subrayado hecho a mano de 1px al 35% de opacidad.",
+        "section": "typography"
+      },
+      {
+        "name": "The Versalitas Rule",
+        "body": "Toda micro-etiqueta, enlace de acción, botón, badge y enlace de navegación va en Inter 500, mayúsculas y tracking entre 0.14em y 0.28em; no hay micro-etiquetas en caja baja.",
+        "section": "typography"
+      },
+      {
+        "name": "The Paper Rests Rule",
+        "body": "En reposo todo es plano; solo flota lo que se separa del papel (insignia, check, menú móvil) o lo que está seleccionado. Un hover no levanta más de 2px y nunca añade sombra nueva.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** mantener Papel Marfil (#FAF9F6) como campo de página y Piedra Caliza (#F4F3EF) para cortes tonales de sección, separados por bordes de 1px Lino Crudo (#E7E2D8).",
+      "**Do** componer titulares en Cormorant Garamond 400 con línea 1.05 y tracking -0.01em, y poner el énfasis en itálica Trébol (#1F8A4C) dentro del titular.",
+      "**Do** usar etiquetas Inter 500 en mayúsculas con tracking de 0.14em–0.28em para eyebrows, botones, enlaces de nav, badges y metadatos.",
+      "**Do** mantener el radio en 2px para todo rectángulo y reservar el 50% para puntos, anillos, la insignia del trébol y controles circulares.",
+      "**Do** reservar Trébol (#1F8A4C) para acción y énfasis, y Pan de Oro (#A67C37) para filetes, eyebrows, números y bordes de insignia.",
+      "**Do** verificar 1024px, 1000px, 820px y 620px: la galería se mantiene a 2 columnas en móvil y el catálogo de pedido a 2 columnas desde 1000px.",
+      "**Do** respetar `prefers-reduced-motion`: animaciones a 0.001ms, scroll automático y reveals visibles sin desplazamiento.",
+      "**Do** conservar objetivos táctiles cómodos: botón de menú de 42px, cierre de lightbox de 46px y botones con padding `1rem 1.9rem`.",
+      "**Do** mantener el foco visible con contorno de 1.5px Trébol (offset 4px global; 3px en tarjetas de pedido; 2px en textarea)."
+    ],
+    "donts": [
+      "**Don't** introducir lujo recargado: nada de negro + oro como código de lujo, degradados brillantes, neones, sombras pesadas ni tarjetas de esquinas muy redondeadas.",
+      "**Don't** copiar patrones de e-commerce genérico: sin insignias de descuento estridentes, banners de urgencia, estética de marketplace ni carrito.",
+      "**Don't** caer en minimalismo frío: sin blanco puro dominante, negro puro, titulares todo-sans ni paleta tecnológica gris-azul.",
+      "**Don't** rellenar superficies extensas con Trébol o Pan de Oro; son acentos y acciones, no fondos (salvo lavados mínimos de selección o promoción).",
+      "**Don't** usar familias fuera de las pilas de Cormorant Garamond e Inter ni pesos superiores a 600.",
+      "**Don't** añadir sombras en reposo ni elevar un hover más de 2px.",
+      "**Don't** superar el radio de 2px en botones, tarjetas, badges, textarea o paneles rectangulares.",
+      "**Don't** usar Pan de Oro para párrafos ni textos largos sobre Papel Marfil; es un acento de etiqueta y filete, no un color de cuerpo."
+    ]
+  }
+}
