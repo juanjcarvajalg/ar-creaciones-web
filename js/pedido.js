@@ -290,7 +290,23 @@
         var stock = resultados[1];
 
         NUMERO = (data.whatsapp && data.whatsapp.numero) || "";
-        PIEZAS = (stock && Array.isArray(stock.piezas)) ? stock.piezas : [];
+
+        // Las piezas (foto, nombre...) vienen de content.json; el precio y el
+        // estado se cruzan desde stock.json por id.
+        var galeria = (data.galeria && Array.isArray(data.galeria.piezas)) ? data.galeria.piezas : [];
+        var stockPorId = {};
+        ((stock && stock.piezas) || []).forEach(function (item) {
+          if (item && item.id) stockPorId[item.id] = item;
+        });
+
+        PIEZAS = galeria.map(function (pieza) {
+          var extra = stockPorId[pieza.id] || {};
+          var copia = {};
+          Object.keys(pieza).forEach(function (clave) { copia[clave] = pieza[clave]; });
+          copia.precio = extra.precio || pieza.precio || "Consultar";
+          copia.estado = extra.estado || pieza.estado || "Stock";
+          return copia;
+        });
 
         renderTextos(data);
         renderCatalogo();

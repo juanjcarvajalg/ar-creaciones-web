@@ -13,8 +13,8 @@ El contenido de la página (textos, fotos y enlaces de WhatsApp) vive en `conten
 ```
 ├── index.html              # Landing (conserva el contenido por defecto como respaldo)
 ├── pedido.html             # Catálogo Promoción · Stock · Cotiza con envío a WhatsApp
-├── content.json            # Textos, galería de la landing, WhatsApp y fotos
-├── stock.json              # Catálogo de pedido.html: 12 piezas con foto, precio y estado (Promoción / Stock)
+├── content.json            # Textos, WhatsApp y las 12 piezas (nombre, materiales, foto...) de la colección
+├── stock.json              # Precio y estado (Promoción / Stock) de cada pieza, solo para pedido.html
 ├── favicon.ico             # Icono de la pestaña (marca de AR Creaciones)
 ├── apple-touch-icon.png    # Icono para móviles y accesos directos
 ├── _headers                # Reglas de caché para Cloudflare
@@ -50,6 +50,7 @@ Estos archivos siguen en el equipo para editar, pero `.gitignore` impide que se 
 
 ## Versiones
 
+- **17/12/2026**: las 12 piezas viven en `content.json` (la landing muestra las 12 fotos sin precio ni estado) y `stock.json` queda solo con `id`, `precio` y `estado` para `pedido.html`. El panel local edita las 12 piezas (foto optimizada, textos, precio y estado como selector Stock/Promoción) y guarda/descarga `content.json` y `stock.json`. La landing pasa a 12 piezas (4 filas de 3 en escritorio, 6 de 2 en móvil).
 - **17/12/2026**: el panel local optimiza las fotos automáticamente al seleccionarlas (redimensiona en el navegador y recomprime a JPEG ~82; piezas 800 px, hero 1600 px, stand 1200 px; las que ya pesan menos de 300 KB y están dentro de tamaño se dejan igual).
 - **16/12/2026**: catálogo de pedido separado en `stock.json` con 12 piezas (fotos `pieza-10` a `pieza-12` añadidas), precios de $25 a $35, las 6 primeras en **Promoción** y el resto en **Stock**; `pedido.html` lee `stock.json` y `content.json`. Encabezado con enlace “Promoción y Stock” y botón de Contacto primario.
 - **16/12/2026**: nueva página `pedido.html` (botón “Promoción · Stock · Cotiza” en Contacto). Catálogo en 4 columnas en escritorio y 2 en móvil, con selección múltiple, mensaje opcional y envío a WhatsApp con piezas, precios y estados. Cada pieza incorpora `precio` y `estado` en `content.json` (valores iniciales “Consultar” y “Stock”, editables desde el panel local). La galería principal pasa a 2 columnas en móvil.
@@ -77,28 +78,28 @@ Opción B: VS Code con la extensión **Live Server** sobre `index.html`.
 ### Con el panel local
 
 1. Con el servidor local encendido, abre `http://localhost:8000/admin.html` en **Chrome o Edge**.
-2. Edita los textos en las secciones: Encabezado, Hero, Carrusel, Galería (con las 9 piezas), La marca, Contacto, Footer y WhatsApp.
+2. Edita los textos en las secciones: Encabezado, Hero, Carrusel, Galería (12 piezas: foto, textos, precio y estado), Página de pedido, La marca, Contacto, Footer y WhatsApp.
 3. Para cambiar una foto, usa el selector de cada pieza. La vista previa se actualiza al instante y queda marcada como "pendiente de guardar".
 4. Pulsa **Guardar en el proyecto** y elige la carpeta raíz del proyecto (la que contiene `index.html`).
    - La primera vez el navegador pedirá permiso de escritura sobre esa carpeta; acéptalo.
-   - El panel sobrescribe `content.json` y copia las fotos seleccionadas a `assets/fotos/` con su nombre definitivo (`pieza-08.jpg`, `hero.jpg`, etc.).
+   - El panel sobrescribe `content.json` y `stock.json`, y copia las fotos seleccionadas a `assets/fotos/` con su nombre definitivo (`pieza-08.jpg`, `hero.jpg`, etc.).
    - Si eliges una carpeta equivocada, avisa y no escribe nada.
 5. Publica los cambios con Git (ver **Publicar cambios**). En local puedes recargar con **Ctrl + F5**.
 
-**Plan B (cualquier navegador):** los botones **Descargar content.json** y **Descargar fotos** descargan los archivos; cópialos manualmente a la raíz del proyecto y a `assets/fotos/` reemplazando los existentes.
+**Plan B (cualquier navegador):** los botones **Descargar content.json**, **Descargar stock.json** y **Descargar fotos** descargan los archivos; cópialos manualmente a la raíz del proyecto y a `assets/fotos/` reemplazando los existentes.
 
 > Si eliges una foto idéntica a la que ya está publicada, la página se verá igual: es el mismo archivo. Para probar un cambio real usa otra foto o modifica el nombre de la pieza.
 >
-> El panel **optimiza las fotos automáticamente** al seleccionarlas: redimensiona en el navegador y recomprime a JPEG ~82 (piezas: máx. 800 px de ancho; hero: 1600 px; stand: 1200 px). Si la foto ya está dentro de ese ancho y pesa menos de 300 KB, se deja tal cual. SVG y GIF se dejan intactos. Las fotos de `stock.json` (catálogo de pedido) se añaden fuera del panel: procésalas antes con `optimizar-imagenes.ps1` o similar (800 px, JPEG ~82).
+> El panel **optimiza las fotos automáticamente** al seleccionarlas: redimensiona en el navegador y recomprime a JPEG ~82 (piezas: máx. 800 px de ancho; hero: 1600 px; stand: 1200 px). Si la foto ya está dentro de ese ancho y pesa menos de 300 KB, se deja tal cual. SVG y GIF se dejan intactos. Las 12 fotos de la colección (tanto para la landing como para la página de pedido) se cambian desde el panel.
 
 ### Cómo funciona la edición
 
-- `content.json` es la fuente única. Al cargar, `js/render.js` rellena los textos, la galería, la franja animada y los enlaces de WhatsApp.
+- `content.json` es la fuente de textos y de las 12 piezas (sin precio ni estado). Al cargar, `js/render.js` rellena la landing con las 12 fotos, sin mostrar precio ni estado.
 - `index.html` conserva el contenido por defecto como respaldo si el JSON no carga.
-- Las piezas de la galería se generan desde `galeria.piezas` (9 elementos: `pieza-01` … `pieza-09`). Para publicar una foto nueva, selecciónala en el panel: se guardará con el mismo nombre que espera el JSON.
-- En escritorio la galería se ve en 3×3; en tablet en 2 columnas; en móvil en 2 columnas.
-- `pedido.html` lee el catálogo de `stock.json` (12 piezas con nombre, precio, estado y foto; 4 columnas en escritorio = 3 filas de 4) y los textos de `catalogo` en `content.json`. El mensaje de WhatsApp se arma con la selección, precios, estados y el texto del cliente, y se abre en `wa.me/584142676856`.
-- `stock.json` se edita directamente (precios y estados por pieza); el panel local sigue administrando `content.json`.
+- Las piezas de la galería se generan desde `galeria.piezas` (12 elementos: `pieza-01` … `pieza-12`). Para cambiar una foto, selecciónala en el panel: se optimiza y se guarda con el mismo nombre que espera el JSON (`assets/fotos/pieza-NN.jpg`).
+- En escritorio la galería se ve en 3 columnas (4 filas de 3); en tablet en 2 columnas; en móvil en 2 columnas (6 filas de 2).
+- `pedido.html` cruza `content.json` (foto, nombre, materiales…) con `stock.json` (`id`, `precio`, `estado`) por `id`. Muestra las 12 piezas con precio y estado (4 columnas en escritorio = 3 filas de 4; 2 en móvil) y los textos de `catalogo`. El mensaje de WhatsApp se arma con la selección, precios, estados y el texto del cliente, y se abre en `wa.me/584142676856`.
+- `stock.json` se puede editar desde el panel (precio y estado por pieza, guardado junto con `content.json`) o directamente a mano; solo afecta a `pedido.html`.
 - También puedes editar `content.json` directamente desde GitHub en el navegador; al guardar el commit, Cloudflare redepliega solo (~1 minuto).
 
 ## Publicar cambios

@@ -117,6 +117,33 @@
         "imagen": "assets/fotos/pieza-09.jpg",
         "alt": "Trío de pulseras de macramé con piedras verdes, turquesas y ámbar y dijes de corazón",
         "mensajeWhatsApp": "Hola AR Creaciones, me interesan las pulseras Corazón."
+      },
+      {
+        "id": "pieza-10",
+        "nombre": "Collar Cascada Tierra",
+        "materiales": "Macramé marrón, ojo de tigre, ónix, jaspe rojo y baño dorado",
+        "descripcion": "Gargantilla de macramé con hilos de ojo de tigre, ónix y jaspe que caen en cascada sobre baño dorado. Una pieza de noche con mucha presencia.",
+        "imagen": "assets/fotos/pieza-10.jpg",
+        "alt": "Collar Cascada Tierra con banda de macramé marrón e hilos de cuentas marrones y negras",
+        "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Collar Cascada Tierra."
+      },
+      {
+        "id": "pieza-11",
+        "nombre": "Collar Amuletos",
+        "materiales": "Cadena dorada con dijes de árbol de la vida, ojo turco, corazón, flor y cascabel",
+        "descripcion": "Cadena dorada cubierta de amuletos: árbol de la vida, ojo turco, corazones, flores y cascabeles. Colorida, divertida y con buena energía.",
+        "imagen": "assets/fotos/pieza-11.jpg",
+        "alt": "Collar Amuletos con cadena dorada y dijes coloridos de árbol de la vida, ojo turco y corazón",
+        "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Collar Amuletos."
+      },
+      {
+        "id": "pieza-12",
+        "nombre": "Brazalete Corazón de Cuarzo",
+        "materiales": "Cuentas de cristal rosa y lila, cordón marrón, corazón de cuarzo rosa y dije AR en baño dorado",
+        "descripcion": "Brazalete enrollado a mano con cristales rosas y lila, y un corazón de cuarzo rosa en marco dorado. Se ajusta a tu muñeca y se lleva solo o combinado.",
+        "imagen": "assets/fotos/pieza-12.jpg",
+        "alt": "Brazalete Corazón de Cuarzo enrollado con cuentas rosas y lila y dije de corazón de cuarzo rosa",
+        "mensajeWhatsApp": "Hola AR Creaciones, me interesa el Brazalete Corazón de Cuarzo."
       }
     ]
   },
