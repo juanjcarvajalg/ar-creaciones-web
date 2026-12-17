@@ -50,6 +50,7 @@ Estos archivos siguen en el equipo para editar, pero `.gitignore` impide que se 
 
 ## Versiones
 
+- **17/12/2026**: el panel local optimiza las fotos automáticamente al seleccionarlas (redimensiona en el navegador y recomprime a JPEG ~82; piezas 800 px, hero 1600 px, stand 1200 px; las que ya pesan menos de 300 KB y están dentro de tamaño se dejan igual).
 - **16/12/2026**: catálogo de pedido separado en `stock.json` con 12 piezas (fotos `pieza-10` a `pieza-12` añadidas), precios de $25 a $35, las 6 primeras en **Promoción** y el resto en **Stock**; `pedido.html` lee `stock.json` y `content.json`. Encabezado con enlace “Promoción y Stock” y botón de Contacto primario.
 - **16/12/2026**: nueva página `pedido.html` (botón “Promoción · Stock · Cotiza” en Contacto). Catálogo en 4 columnas en escritorio y 2 en móvil, con selección múltiple, mensaje opcional y envío a WhatsApp con piezas, precios y estados. Cada pieza incorpora `precio` y `estado` en `content.json` (valores iniciales “Consultar” y “Stock”, editables desde el panel local). La galería principal pasa a 2 columnas en móvil.
 - **15/12/2026**: publicación en Cloudflare Workers (`ar-creaciones-web.juanjcarvajalg.workers.dev`). Imágenes optimizadas (assets de 2,6 MB a 1,28 MB), logos en WebP con transparencia, `_headers` verificados, `.gitignore` y README actualizados.
@@ -88,7 +89,7 @@ Opción B: VS Code con la extensión **Live Server** sobre `index.html`.
 
 > Si eliges una foto idéntica a la que ya está publicada, la página se verá igual: es el mismo archivo. Para probar un cambio real usa otra foto o modifica el nombre de la pieza.
 >
-> Las fotos nuevas conviene optimizarlas antes de publicar: las piezas se muestran a un máximo de 800 px de ancho (calidad JPEG ~82); no subas originales de varios megas.
+> El panel **optimiza las fotos automáticamente** al seleccionarlas: redimensiona en el navegador y recomprime a JPEG ~82 (piezas: máx. 800 px de ancho; hero: 1600 px; stand: 1200 px). Si la foto ya está dentro de ese ancho y pesa menos de 300 KB, se deja tal cual. SVG y GIF se dejan intactos. Las fotos de `stock.json` (catálogo de pedido) se añaden fuera del panel: procésalas antes con `optimizar-imagenes.ps1` o similar (800 px, JPEG ~82).
 
 ### Cómo funciona la edición
 
